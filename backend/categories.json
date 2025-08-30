@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Technology",
+    "slug": "technology",
+    "description": "Posts about technological advancements, AI, gadgets, and innovations shaping the modern world."
+  },
+  {
+    "name": "Travel",
+    "slug": "travel",
+    "description": "Posts covering travel destinations, tips, guides, and experiences around the world."
+  },
+  {
+    "name": "Health",
+    "slug": "health",
+    "description": "Posts on fitness, diet plans, mental health, yoga, and general well-being."
+  },
+  {
+    "name": "Programming",
+    "slug": "programming",
+    "description": "Posts about programming languages, frameworks, data structures, and software development tips."
+  },
+  {
+    "name": "Automobile",
+    "slug": "automobile",
+    "description": "Posts discussing cars, electric vehicles, and innovations in the automobile industry."
+  },
+  {
+    "name": "Lifestyle",
+    "slug": "lifestyle",
+    "description": "Posts about lifestyle, habits, social trends, and ways to improve everyday life."
+  },
+  {
+    "name": "Finance",
+    "slug": "finance",
+    "description": "Posts related to personal finance, saving tips, investing, and money management."
+  },
+  {
+    "name": "Science",
+    "slug": "science",
+    "description": "Posts exploring scientific discoveries, research, and educational content."
+  },
+  {
+    "name": "Environment",
+    "slug": "environment",
+    "description": "Posts focused on environmental issues, climate change, and sustainability."
+  },
+  {
+    "name": "Entertainment",
+    "slug": "entertainment",
+    "description": "Posts about movies, TV shows, pop culture, and entertainment news."
+  },
+  {
+    "name": "Food",
+    "slug": "food",
+    "description": "Posts covering recipes, cooking tips, and food-related experiences."
+  }
+]

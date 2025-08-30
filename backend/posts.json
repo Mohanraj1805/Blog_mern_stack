@@ -1,0 +1,182 @@
+[
+  {
+    "title": "The Future of AI in Healthcare",
+    "content": "AI is transforming the healthcare industry by improving diagnostics and patient care.",
+    "author": "Mohan Raj",
+    "image": "https://picsum.photos/seed/aihealth/600/400",
+    "category": "Technology",
+    "createdAt": "2025-08-01T10:30:00Z",
+    "updatedAt": "2025-08-02T15:45:00Z"
+  },
+  {
+    "title": "Top 10 Tourist Places in India",
+    "content": "From Kashmir to Kanyakumari, here are the must-visit destinations in India.",
+    "author": "Ananya Sharma",
+    "image": "https://picsum.photos/seed/india/600/400",
+    "category": "Travel",
+    "createdAt": "2025-07-28T08:15:00Z",
+    "updatedAt": "2025-07-29T12:00:00Z"
+  },
+  {
+    "title": "Best Diet Plans for Students",
+    "content": "Healthy eating habits for students who want to stay fit and active.",
+    "author": "Ravi Kumar",
+    "image": "https://picsum.photos/seed/healthdiet/600/400",
+    "category": "Health",
+    "createdAt": "2025-07-15T09:00:00Z",
+    "updatedAt": "2025-07-16T11:20:00Z"
+  },
+  {
+    "title": "How to Build Your First React App",
+    "content": "A step-by-step guide to building your first web application using React.js.",
+    "author": "Mohan Raj",
+    "image": "https://picsum.photos/seed/reactapp/600/400",
+    "category": "Programming",
+    "createdAt": "2025-07-10T14:30:00Z",
+    "updatedAt": "2025-07-12T10:15:00Z"
+  },
+  {
+    "title": "The Rise of Electric Cars",
+    "content": "Electric vehicles are the future of transportation, reducing emissions worldwide.",
+    "author": "Priya Nair",
+    "image": "https://picsum.photos/seed/electriccar/600/400",
+    "category": "Automobile",
+    "createdAt": "2025-06-25T18:45:00Z",
+    "updatedAt": "2025-06-26T09:00:00Z"
+  },
+  {
+    "title": "Mastering Data Structures in Python",
+    "content": "Learn arrays, linked lists, stacks, and queues with Python examples.",
+    "author": "Arjun Das",
+    "image": "https://picsum.photos/seed/python/600/400",
+    "category": "Programming",
+    "createdAt": "2025-06-20T07:00:00Z",
+    "updatedAt": "2025-06-21T11:10:00Z"
+  },
+  {
+    "title": "The Impact of Social Media on Teenagers",
+    "content": "Analyzing both the positive and negative effects of social media on youth.",
+    "author": "Meera Joshi",
+    "image": "https://picsum.photos/seed/socialmedia/600/400",
+    "category": "Lifestyle",
+    "createdAt": "2025-06-12T16:00:00Z",
+    "updatedAt": "2025-06-13T12:30:00Z"
+  },
+  {
+    "title": "How to Save Money in College",
+    "content": "Practical tips for students to manage expenses and save effectively.",
+    "author": "Rahul Menon",
+    "image": "https://picsum.photos/seed/money/600/400",
+    "category": "Finance",
+    "createdAt": "2025-06-05T08:45:00Z",
+    "updatedAt": "2025-06-06T10:15:00Z"
+  },
+  {
+    "title": "Top 5 Programming Languages in 2025",
+    "content": "Python, JavaScript, Rust, Go, and TypeScript dominate the developer world.",
+    "author": "Mohan Raj",
+    "image": "https://picsum.photos/seed/coding/600/400",
+    "category": "Programming",
+    "createdAt": "2025-05-28T09:30:00Z",
+    "updatedAt": "2025-05-29T14:20:00Z"
+  },
+  {
+    "title": "Yoga for Beginners",
+    "content": "Simple yoga poses that anyone can start with for better health and flexibility.",
+    "author": "Sneha Kapoor",
+    "image": "https://picsum.photos/seed/yoga/600/400",
+    "category": "Health",
+    "createdAt": "2025-05-20T06:00:00Z",
+    "updatedAt": "2025-05-21T08:30:00Z"
+  },
+  {
+    "title": "The Science Behind Good Sleep",
+    "content": "Understanding sleep cycles and how to improve rest quality.",
+    "author": "Dr. Kavya",
+    "image": "https://picsum.photos/seed/sleep/600/400",
+    "category": "Science",
+    "createdAt": "2025-05-15T23:00:00Z",
+    "updatedAt": "2025-05-16T09:45:00Z"
+  },
+  {
+    "title": "Best Gaming Laptops of 2025",
+    "content": "A review of the top gaming laptops available this year.",
+    "author": "Vikram Singh",
+    "image": "https://picsum.photos/seed/gaming/600/400",
+    "category": "Technology",
+    "createdAt": "2025-05-10T13:00:00Z",
+    "updatedAt": "2025-05-11T15:30:00Z"
+  },
+  {
+    "title": "How to Start Investing in Stocks",
+    "content": "Beginner-friendly guide to understanding the stock market.",
+    "author": "Neha Reddy",
+    "image": "https://picsum.photos/seed/stocks/600/400",
+    "category": "Finance",
+    "createdAt": "2025-05-01T11:15:00Z",
+    "updatedAt": "2025-05-02T12:40:00Z"
+  },
+  {
+    "title": "The Importance of Cybersecurity",
+    "content": "Learn how to protect your personal data online.",
+    "author": "Mohan Raj",
+    "image": "https://picsum.photos/seed/cybersecurity/600/400",
+    "category": "Technology",
+    "createdAt": "2025-04-28T08:50:00Z",
+    "updatedAt": "2025-04-29T10:10:00Z"
+  },
+  {
+    "title": "Best Books to Read in 2025",
+    "content": "A list of must-read books for personal growth and knowledge.",
+    "author": "Anjali Verma",
+    "image": "https://picsum.photos/seed/books/600/400",
+    "category": "Lifestyle",
+    "createdAt": "2025-04-22T20:20:00Z",
+    "updatedAt": "2025-04-23T11:35:00Z"
+  },
+  {
+    "title": "Climate Change and Its Effects",
+    "content": "A deep dive into how climate change impacts daily life.",
+    "author": "Dr. Manish",
+    "image": "https://picsum.photos/seed/climate/600/400",
+    "category": "Environment",
+    "createdAt": "2025-04-15T07:45:00Z",
+    "updatedAt": "2025-04-16T09:25:00Z"
+  },
+  {
+    "title": "The Evolution of Smartphones",
+    "content": "How smartphones changed from basic devices to mini-computers.",
+    "author": "Kiran Patel",
+    "image": "https://picsum.photos/seed/smartphone/600/400",
+    "category": "Technology",
+    "createdAt": "2025-04-10T12:10:00Z",
+    "updatedAt": "2025-04-11T14:30:00Z"
+  },
+  {
+    "title": "Top 5 Movies to Watch This Year",
+    "content": "A list of the most anticipated movies of 2025.",
+    "author": "Rajesh Iyer",
+    "image": "https://picsum.photos/seed/movies/600/400",
+    "category": "Entertainment",
+    "createdAt": "2025-04-02T18:15:00Z",
+    "updatedAt": "2025-04-03T09:50:00Z"
+  },
+  {
+    "title": "Cooking Easy Meals at Home",
+    "content": "Quick and tasty recipes for busy people.",
+    "author": "Divya Krishnan",
+    "image": "https://picsum.photos/seed/food/600/400",
+    "category": "Food",
+    "createdAt": "2025-03-25T07:30:00Z",
+    "updatedAt": "2025-03-26T10:40:00Z"
+  },
+  {
+    "title": "The Benefits of Meditation",
+    "content": "How meditation helps reduce stress and improves focus.",
+    "author": "Mohan Raj",
+    "image": "https://picsum.photos/seed/meditation/600/400",
+    "category": "Health",
+    "createdAt": "2025-03-15T06:00:00Z",
+    "updatedAt": "2025-03-16T09:15:00Z"
+  }
+]
